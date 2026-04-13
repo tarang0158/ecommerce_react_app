@@ -6,7 +6,7 @@ function ProductList() {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    axios.get("https://fakestoreapi.com/products")
+    axios.get("/api/products")
       .then(res => setProducts(res.data));
   }, []);
 

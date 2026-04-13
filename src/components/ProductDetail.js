@@ -9,7 +9,7 @@ function ProductDetail() {
   const { addToCart } = useContext(CartContext);
 
   useEffect(() => {
-    axios.get(`https://fakestoreapi.com/products/${id}`)
+    axios.get(`/api/products/${id}`)
       .then(res => setProduct(res.data));
   }, [id]);
 
